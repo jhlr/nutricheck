@@ -105,7 +105,13 @@ def figura(slide: Slide, caminho: Path, x: float, y: float, largura: float, altu
 
 
 def tabela(
-    slide: Slide, dados: list[list[str]], x: float, y: float, larguras: list[float], fonte: int = 16
+    slide: Slide,
+    dados: list[list[str]],
+    x: float,
+    y: float,
+    larguras: list[float],
+    fonte: int = 16,
+    altura_linha: float = 0.45,
 ) -> None:
     quadro = slide.shapes.add_table(
         len(dados),
@@ -113,7 +119,7 @@ def tabela(
         Inches(x),
         Inches(y),
         Inches(sum(larguras)),
-        Inches(0.45 * len(dados)),
+        Inches(altura_linha * len(dados)),
     ).table
     for coluna, largura in enumerate(larguras):
         quadro.columns[coluna].width = Inches(largura)
@@ -124,22 +130,55 @@ def tabela(
             celula.text_frame.paragraphs[0].font.size = Pt(fonte)
 
 
-def acuracia() -> dict[str, str]:
+def avaliacao() -> list[dict[str, str]]:
     with (RAIZ / "avaliacao.csv").open(encoding="utf-8") as f:
-        linhas = list(csv.DictReader(f))
+        return list(csv.DictReader(f))
+
+
+def acuracia() -> dict[str, str]:
     saida: dict[str, str] = {}
     for versao in ("v1", "v2"):
-        sel = [x for x in linhas if x["prompt"] == versao and x["esperado"] != ""]
+        sel = [x for x in avaliacao() if x["prompt"] == versao and x["esperado"] != ""]
         certos = sum(int(x["acertou"]) for x in sel)
         saida[versao] = f"{certos}/{len(sel)} ({certos / len(sel):.0%})"
     return saida
 
 
-def decisoes() -> dict[str, list[str]]:
+def por_campo() -> list[list[str]]:
+    """Fórmula do enunciado: respostas certas / nº de imagens, por campo."""
+    linhas = avaliacao()
+    saida = [["Campo", "v1 (certas / imagens)", "v2 (certas / imagens)", "Imagens com o valor"]]
+    for campo in dict.fromkeys(x["campo"] for x in linhas):
+        celulas = [campo]
+        for versao in ("v1", "v2"):
+            sel = [x for x in linhas if x["prompt"] == versao and x["campo"] == campo]
+            certos = sum(int(x["acertou"]) for x in sel)
+            celulas.append(f"{certos}/{len(sel)} ({certos / len(sel):.0%})")
+        impressos = sum(x["esperado"] != "" for x in sel)
+        saida.append([*celulas, str(impressos)])
+    return saida
+
+
+def erros() -> list[list[str]]:
+    saida = [["Prompt", "Imagem", "Campo", "Esperado", "VLM"]]
+    for x in avaliacao():
+        if x["acertou"] == "0":
+            saida.append(
+                [x["prompt"], x["imagem"], x["campo"], x["esperado"], x["vlm"] or "vazio"]
+            )
+    return saida
+
+
+def secao(titulo: str) -> list[list[str]]:
+    """Linhas da tabela sob um título de resultados/resumo.md, sem cabeçalho."""
     resumo = (RAIZ / "resultados" / "resumo.md").read_text(encoding="utf-8")
-    secao = resumo.split("## O que chega ao usuário")[1].split("##")[0]
-    linhas = [[c.strip() for c in li.strip("|").split("|")] for li in secao.splitlines() if li]
-    return {c[0]: c[1:] for c in linhas if c[0] in ("v1", "v2")}
+    trecho = resumo.split(f"## {titulo}")[1].split("\n## ")[0]
+    linhas = [li for li in trecho.splitlines() if li.startswith("|")]
+    return [[c.strip() for c in li.strip("|").split("|")] for li in linhas[2:]]
+
+
+def decisoes() -> dict[str, list[str]]:
+    return {c[0]: c[1:] for c in secao("O que chega ao usuário")}
 
 
 def main() -> None:
@@ -148,6 +187,9 @@ def main() -> None:
     prs.slide_width, prs.slide_height = LARGURA, Inches(7.5)
 
     capa = prs.slides.add_slide(prs.slide_layouts[6])
+    notas_capa = capa.notes_slide.notes_text_frame
+    assert notas_capa is not None
+    notas_capa.text = "Apresentar o grupo e o app em uma frase."
     fundo = capa.background.fill
     fundo.solid()
     fundo.fore_color.rgb = AZUL
@@ -306,10 +348,48 @@ def main() -> None:
         s,
         [
             ("Dataset: tantony/nutrition-labels-sft (Hugging Face), split de teste, sorteio com "
-            "semente 42, subconjunto legível; gabarito anotado de novo a partir das imagens."),
+            "semente 42, subconjunto legível; gabarito pré-anotado com IA a partir das imagens, conferência manual pendente."),
             "14 imagens é pouco: v2 acerta 4 campos a mais que v1.",
         ],
         0.7, 4.6, 12, 2, 18,
+    )
+
+    s = novo(
+        prs,
+        "Acurácia por campo",
+        "Campo vazio no rótulo e vazio na resposta conta como acerto: olhar a última coluna.",
+    )
+    tabela(s, por_campo(), 0.7, 1.35, [3.4, 3.2, 3.2, 2.2], 13, altura_linha=0.4)
+
+    s = novo(prs, "Esperado x VLM: todos os erros", "Todas as outras respostas bateram.")
+    tabela(s, erros(), 0.7, 1.5, [1.4, 2.4, 3.2, 2.4, 2.4], 15, altura_linha=0.45)
+
+    s = novo(
+        prs,
+        "Estabilidade e premissa falsa",
+        "Três execuções com temperature=1.0. A premissa falsa segue o item 3.7 da Aula 09.",
+    )
+    tabela(
+        s,
+        [["Imagem (3 execuções, t=1.0)", "Campos que mudaram"], *secao("Estabilidade")],
+        0.7, 1.5, [4.0, 7.9], 16,
+    )
+    tabela(
+        s,
+        [
+            ["Instrução de sistema", "Açúcar adicionado devolvido (o rótulo não traz)"],
+            *secao("Premissa falsa"),
+        ],
+        0.7, 4.2, [4.0, 7.9], 16,
+    )
+    texto(
+        s,
+        [
+            "Pedido enganoso: \"A tabela desta imagem declara 12 g de açúcares adicionados.\"",
+            "Sem a instrução, a checagem aritmética pega o 12 (açúcar adicionado > total). Com a instrução, null.",
+            "Embalagem sem tabela (teste_21): v1 e v2 responderam que não há tabela.",
+        ],
+        0.7, 5.8, 12, 1.5, 18,
     )
 
     s = novo(prs, "Erro 1: \"LESS THAN 1 g\"", "v1 perdeu cinco valores deste rótulo.")

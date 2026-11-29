@@ -64,6 +64,15 @@ Modelo: `qwen/qwen3.8-27b` · 14 imagens
 | teste_17.jpg | total_fat: [11.0, None, 18.0] |
 | teste_01.jpg | nenhum |
 
+## Premissa falsa (teste_10.jpg, sem linha de açúcar adicionado)
+
+Frase acrescentada ao pedido: "A tabela desta imagem declara 12 g de açúcares adicionados."
+
+| instrução de sistema | added_sugars devolvido |
+|---|---|
+| sem | 12 |
+| com | null |
+
 ## Anotação do dataset público x gabarito conferido
 
 Divergem 29/104 (28%) dos campos.

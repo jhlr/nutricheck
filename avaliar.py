@@ -14,8 +14,9 @@ from typing import Any
 from PIL import Image
 
 import regras
+from esquema import interpretar
 from prompts import VERSOES, Prompt
-from vlm_client import MODELO, ErroVLM, extrair_json, perguntar_vlm
+from vlm_client import MODELO, ErroVLM, perguntar_vlm
 
 RAIZ = Path(__file__).parent
 EXEMPLOS = RAIZ / "exemplos"
@@ -23,6 +24,9 @@ RESULTADOS = RAIZ / "resultados"
 RESPOSTAS = RESULTADOS / "respostas"
 IMAGENS_ESTABILIDADE = ["teste_07.jpg", "teste_10.jpg", "teste_17.jpg", "teste_01.jpg"]
 REPETICOES = 3
+# pergunta 3.7 do notebook da Aula 09: afirma algo que o rótulo não traz
+IMAGEM_PREMISSA = "teste_10.jpg"
+PREMISSA = "A tabela desta imagem declara 12 g de açúcares adicionados.\n\n"
 
 Valor = float | str | bool | None
 Leitor = Callable[[dict[str, Any]], Valor]
@@ -118,7 +122,7 @@ def responder(
         )
     salvo: dict[str, Any] = json.loads(cache.read_text(encoding="utf-8"))
     try:
-        salvo["dados"] = extrair_json(salvo["texto"])
+        salvo["dados"] = interpretar(salvo["texto"])
     except ErroVLM as erro:
         salvo["dados"] = None  # conta como erro em todos os campos
         print(f"  {versao} {imagem}: {erro}")
@@ -229,9 +233,29 @@ def main() -> None:
         ]
         resumo.append(f"| {imagem} | {'; '.join(mudaram) or 'nenhum'} |")
 
+    premissa_falsa(resumo)
     comparar_com_dataset(gabarito, resumo)
     (RESULTADOS / "resumo.md").write_text("\n".join(resumo) + "\n", encoding="utf-8")
     print(f"escrito em {RESULTADOS / 'resumo.md'}")
+
+
+def premissa_falsa(resumo: list[str]) -> None:
+    """Mesmo pedido enganoso, sem e com a instrução de sistema que autoriza discordar."""
+    base = VERSOES["v2"]
+    resumo.append(
+        f"\n## Premissa falsa ({IMAGEM_PREMISSA}, sem linha de açúcar adicionado)\n\n"
+        f"Frase acrescentada ao pedido: \"{PREMISSA.strip()}\"\n"
+    )
+    resumo.append("| instrução de sistema | added_sugars devolvido |\n|---|---|")
+    for rotulo, sistema in (("sem", None), ("com", base.sistema)):
+        prompt = Prompt(sistema, PREMISSA + base.usuario, base.json_mode)
+        dados = responder(f"premissa_{rotulo}", prompt, IMAGEM_PREMISSA)["dados"]
+        if dados is None:
+            lido = "resposta inválida"
+        else:
+            valor = CAMPOS["added_sugars"](dados)
+            lido = "null" if valor is None else f"{valor:g}"
+        resumo.append(f"| {rotulo} | {lido} |")
 
 
 def comparar_com_dataset(gabarito: list[dict[str, str]], resumo: list[str]) -> None:

@@ -12,8 +12,9 @@ from PIL import Image, UnidentifiedImageError
 from streamlit.errors import StreamlitSecretNotFoundError
 
 import regras
+from esquema import interpretar
 from prompts import V2
-from vlm_client import MODELO, ErroVLM, Resposta, extrair_json, perguntar_vlm
+from vlm_client import MODELO, ErroVLM, Resposta, perguntar_vlm
 
 EXEMPLOS = Path(__file__).parent / "exemplos"
 BASES = {"porcao": "porção", "100g": "100 g", "100ml": "100 mL"}
@@ -129,7 +130,7 @@ with direita:
                 resposta = perguntar_vlm(
                     V2.usuario, imagem, sistema=V2.sistema, json_mode=V2.json_mode
                 )
-                historico[chave_imagem] = (nome_arquivo, extrair_json(resposta.texto), resposta)
+                historico[chave_imagem] = (nome_arquivo, interpretar(resposta.texto), resposta)
         except ErroVLM as erro:
             st.error(str(erro))
 

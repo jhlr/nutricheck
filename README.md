@@ -20,7 +20,8 @@ devolve <saída>", e um parágrafo sobre por que isso importa.
 foto → pré-processo (≤ 1024 px, base64) → prompt com esquema JSON → VLM → validação e regras em
 código → interface
 
-O modelo só transcreve a tabela. Quem julga é `regras.py`:
+A resposta é validada contra o esquema fixo (`esquema.py`); fora dele o app mostra o erro. O modelo
+só transcreve a tabela. Quem julga é `regras.py`:
 
 | regra | fonte |
 |---|---|
@@ -37,7 +38,16 @@ raciocínio (`reasoning_effort="none"`).
 
 Interface em Streamlit. **[GRUPO]** justificativa da escolha.
 
+### Relação com o notebook da Aula 09
+
+`vlm_client.py` usa os mesmos nomes e o mesmo fluxo (`img_para_data_url`, `perguntar_vlm`,
+`extrair_json`, mesmo modelo, até 1024 px). Diferenças: uma imagem por chamada, correção de rotação
+EXIF, retorno com contagem de tokens, espera pelo `retry-after` da API, `temperature=0` por padrão e
+erros convertidos em mensagem para o usuário.
+
 ## Como rodar
+
+Requer Python 3.11 ou mais novo.
 
 ```bash
 python -m venv .venv
@@ -64,8 +74,8 @@ estabilidade em 3 execuções com `temperature=1.0`.
 Dados: split de teste de
 [tantony/nutrition-labels-sft](https://huggingface.co/datasets/tantony/nutrition-labels-sft), que
 não declara licença (por isso as imagens não são versionadas). A anotação pública tem erros, então
-o gabarito (`exemplos/gabarito.csv`, 13 rótulos reais e 1 controle sem tabela) foi anotado de novo
-a partir das imagens.
+o gabarito (`exemplos/gabarito.csv`, 13 rótulos reais e 1 controle sem tabela) foi pré-anotado com
+IA a partir das imagens. **[GRUPO]** registrar quais linhas foram conferidas à mão.
 
 ## Resultados (14 imagens, 29/11/2026)
 
@@ -77,6 +87,10 @@ a partir das imagens.
 
 - Estabilidade (v2, `temperature=1.0`, 4 imagens, 3 execuções): só `teste_17` mudou, com a gordura
   total coberta por reflexo lida como 11 g, vazia e 18 g. As checagens denunciaram 11 g e 18 g.
+- Premissa falsa (pedido com "12 g de açúcares adicionados" numa tabela que não tem essa linha):
+  sem instrução de sistema o VLM aceitou e devolveu 12; com a instrução devolveu `null`. A checagem
+  aritmética (açúcar adicionado maior que açúcar total) pega o 12 e não pega o `null`. Uma execução
+  por configuração, então é um sinal, não uma taxa.
 - A anotação pública do dataset diverge do gabarito em 29 de 104 campos.
 - Tabela completa e lista de erros: [resultados/resumo.md](resultados/resumo.md).
 
