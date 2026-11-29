@@ -1,0 +1,6 @@
+{
+  "texto": "```json\n{\n  \"eh_tabela_nutricional\": true,\n  \"serving_size\": \"1/20 package (28g/about 1/4 cup dry mix)\",\n  \"servings_per_container\": \"20\",\n  \"base\": \"porcao\",\n  \"calories\": 110,\n  \"nutrients\": {\n    \"total_fat\": {\n      \"amount\": 2,\n      \"unit\": \"g\",\n      \"daily_value\": 3\n    },\n    \"saturated_fat\": {\n      \"amount\": 1,\n      \"unit\": \"g\",\n      \"daily_value\": 4\n    },\n    \"trans_fat\": {\n      \"amount\": 0,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"cholesterol\": {\n      \"amount\": 0,\n      \"unit\": \"mg\",\n      \"daily_value\": 0\n    },\n    \"sodium\": {\n      \"amount\": 110,\n      \"unit\": \"mg\",\n      \"daily_value\": 5\n    },\n    \"total_carbohydrate\": {\n      \"amount\": 23,\n      \"unit\": \"g\",\n      \"daily_value\": 8\n    },\n    \"dietary_fiber\": {\n      \"amount\": 1,\n      \"unit\": \"g\",\n      \"daily_value\": 4\n    },\n    \"total_sugars\": {\n      \"amount\": 17,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"added_sugars\": null,\n    \"protein\": {\n      \"amount\": 1,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"salt\": null\n  }\n}\n```",
+  "tokens_entrada": 2199,
+  "tokens_saida": 422,
+  "segundos": 1.9206990410002618
+}

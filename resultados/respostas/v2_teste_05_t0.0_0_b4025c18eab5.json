@@ -1,0 +1,6 @@
+{
+  "texto": "{\n  \"eh_tabela_nutricional\": true,\n  \"serving_size\": \"5 squares (40 g)\",\n  \"servings_per_container\": null,\n  \"base\": \"porcao\",\n  \"calories\": 210,\n  \"nutrients\": {\n    \"total_fat\": {\n      \"amount\": 12,\n      \"unit\": \"g\",\n      \"daily_value\": 18\n    },\n    \"saturated_fat\": {\n      \"amount\": 7,\n      \"unit\": \"g\",\n      \"daily_value\": 35\n    },\n    \"trans_fat\": {\n      \"amount\": 0,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"cholesterol\": {\n      \"amount\": 5,\n      \"unit\": \"mg\",\n      \"daily_value\": 2\n    },\n    \"sodium\": {\n      \"amount\": 35,\n      \"unit\": \"mg\",\n      \"daily_value\": 1\n    },\n    \"total_carbohydrate\": {\n      \"amount\": 25,\n      \"unit\": \"g\",\n      \"daily_value\": 8\n    },\n    \"dietary_fiber\": {\n      \"amount\": 1,\n      \"unit\": \"g\",\n      \"daily_value\": 4\n    },\n    \"total_sugars\": {\n      \"amount\": 23,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"added_sugars\": null,\n    \"protein\": {\n      \"amount\": 2,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"salt\": null\n  }\n}",
+  "tokens_entrada": 1527,
+  "tokens_saida": 411,
+  "segundos": 2.03626366699973
+}

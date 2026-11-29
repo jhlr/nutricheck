@@ -1,0 +1,6 @@
+{
+  "texto": "{\n  \"eh_tabela_nutricional\": true,\n  \"serving_size\": \"1/2 cup (120mL) condensed soup\",\n  \"servings_per_container\": \"about 2.5\",\n  \"base\": \"porcao\",\n  \"calories\": 100,\n  \"nutrients\": {\n    \"total_fat\": {\n      \"amount\": 18,\n      \"unit\": \"g\",\n      \"daily_value\": 9\n    },\n    \"saturated_fat\": {\n      \"amount\": 1,\n      \"unit\": \"g\",\n      \"daily_value\": 5\n    },\n    \"trans_fat\": {\n      \"amount\": 0,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"cholesterol\": {\n      \"amount\": 5,\n      \"unit\": \"mg\",\n      \"daily_value\": 2\n    },\n    \"sodium\": {\n      \"amount\": 870,\n      \"unit\": \"mg\",\n      \"daily_value\": 36\n    },\n    \"total_carbohydrate\": {\n      \"amount\": 9,\n      \"unit\": \"g\",\n      \"daily_value\": 3\n    },\n    \"dietary_fiber\": {\n      \"amount\": 2,\n      \"unit\": \"g\",\n      \"daily_value\": 8\n    },\n    \"total_sugars\": {\n      \"amount\": 1,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"added_sugars\": null,\n    \"protein\": {\n      \"amount\": 1,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"salt\": null\n  }\n}",
+  "tokens_entrada": 2551,
+  "tokens_saida": 421,
+  "segundos": 1.9085596250006347
+}

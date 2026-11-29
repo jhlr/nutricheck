@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+dados/
+exemplos/*.jpg
+exemplos/gabarito_dataset.json
+graphify-out/
+.mypy_cache/
+.claude/
+resultados/execucao.log
+.playwright-mcp/

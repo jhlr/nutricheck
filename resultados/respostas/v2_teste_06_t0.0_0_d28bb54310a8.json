@@ -1,0 +1,6 @@
+{
+  "texto": "{\n  \"eh_tabela_nutricional\": true,\n  \"serving_size\": \"1 Cup (240 mL)\",\n  \"servings_per_container\": \"2\",\n  \"base\": \"porcao\",\n  \"calories\": 150,\n  \"nutrients\": {\n    \"total_fat\": {\n      \"amount\": 2.5,\n      \"unit\": \"g\",\n      \"daily_value\": 4\n    },\n    \"saturated_fat\": {\n      \"amount\": 1.5,\n      \"unit\": \"g\",\n      \"daily_value\": 8\n    },\n    \"trans_fat\": {\n      \"amount\": 0,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"cholesterol\": {\n      \"amount\": 15,\n      \"unit\": \"mg\",\n      \"daily_value\": 5\n    },\n    \"sodium\": {\n      \"amount\": 250,\n      \"unit\": \"mg\",\n      \"daily_value\": 10\n    },\n    \"total_carbohydrate\": {\n      \"amount\": 23,\n      \"unit\": \"g\",\n      \"daily_value\": 8\n    },\n    \"dietary_fiber\": {\n      \"amount\": 0,\n      \"unit\": \"g\",\n      \"daily_value\": 0\n    },\n    \"total_sugars\": {\n      \"amount\": 23,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"added_sugars\": null,\n    \"protein\": {\n      \"amount\": 11,\n      \"unit\": \"g\",\n      \"daily_value\": 21\n    },\n    \"salt\": null\n  }\n}",
+  "tokens_entrada": 2551,
+  "tokens_saida": 420,
+  "segundos": 2.3999519999997574
+}

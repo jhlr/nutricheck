@@ -1,0 +1,6 @@
+{
+  "texto": "{\n  \"eh_tabela_nutricional\": true,\n  \"serving_size\": null,\n  \"servings_per_container\": null,\n  \"base\": \"100g\",\n  \"calories\": 248,\n  \"nutrients\": {\n    \"total_fat\": {\n      \"amount\": 19,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"saturated_fat\": {\n      \"amount\": 12.9,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"trans_fat\": null,\n    \"cholesterol\": null,\n    \"sodium\": null,\n    \"total_carbohydrate\": {\n      \"amount\": 1.5,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"dietary_fiber\": null,\n    \"total_sugars\": {\n      \"amount\": 1.5,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"added_sugars\": null,\n    \"protein\": {\n      \"amount\": 17.5,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    },\n    \"salt\": {\n      \"amount\": 0.6,\n      \"unit\": \"g\",\n      \"daily_value\": null\n    }\n  }\n}",
+  "tokens_entrada": 2551,
+  "tokens_saida": 334,
+  "segundos": 1.869146125000043
+}
