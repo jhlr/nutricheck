@@ -119,8 +119,7 @@ depois de conferidas nas fotos. A conferência foi pontual, não da planilha int
 
 ![App](prints/app_alto.png)
 
-Slides: [slides/rotulo_kids.pptx](slides/rotulo_kids.pptx), gerados por `slides/gerar_slides.py`
-(`uv run --with python-pptx --with pillow python -m slides.gerar_slides`).
+Slides: [slides/rotulo_kids.pptx](slides/rotulo_kids.pptx).
 
 ## Limitações
 
