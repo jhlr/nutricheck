@@ -1,0 +1,1814 @@
+{
+ "IMG_20261129_181842.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "10g (1 colher de sopa)",
+  "servings_per_container": "50",
+  "base": "100g",
+  "calories": 747,
+  "nutrients": {
+   "total_fat": {
+    "amount": 83,
+    "unit": "g",
+    "daily_value": 13
+   },
+   "saturated_fat": {
+    "amount": 54,
+    "unit": "g",
+    "daily_value": 27
+   },
+   "trans_fat": null,
+   "cholesterol": null,
+   "sodium": {
+    "amount": 493,
+    "unit": "mg",
+    "daily_value": 2
+   },
+   "total_carbohydrate": null,
+   "dietary_fiber": null,
+   "total_sugars": null,
+   "added_sugars": null,
+   "protein": null,
+   "salt": null
+  }
+ },
+ "IMG_20261129_181858.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "30 g (14 UNID)",
+  "servings_per_container": "3",
+  "base": "porcao",
+  "calories": 96,
+  "nutrients": {
+   "total_fat": {
+    "amount": 3.4,
+    "unit": "g",
+    "daily_value": 5
+   },
+   "saturated_fat": {
+    "amount": 0.8,
+    "unit": "g",
+    "daily_value": 4
+   },
+   "trans_fat": {
+    "amount": 0.3,
+    "unit": "g",
+    "daily_value": 15
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 33,
+    "unit": "mg",
+    "daily_value": 2
+   },
+   "total_carbohydrate": {
+    "amount": 14,
+    "unit": "g",
+    "daily_value": 5
+   },
+   "dietary_fiber": {
+    "amount": 0.4,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "total_sugars": {
+    "amount": 2.2,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 1.7,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "protein": {
+    "amount": 1.4,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_181927.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "80 g (1 prato)",
+  "servings_per_container": "5",
+  "base": "porcao",
+  "calories": 300,
+  "nutrients": {
+   "total_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "saturated_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "total_carbohydrate": {
+    "amount": 62,
+    "unit": "g",
+    "daily_value": 21
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": 2,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "protein": {
+    "amount": 11,
+    "unit": "g",
+    "daily_value": 22
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_181943.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "1 g (1/4 colher de chá)",
+  "servings_per_container": "1.000",
+  "base": "porcao",
+  "calories": null,
+  "nutrients": {
+   "total_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "saturated_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 390,
+    "unit": "mg",
+    "daily_value": 20
+   },
+   "total_carbohydrate": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "protein": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182015.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "5g (1 colher de chá)",
+  "servings_per_container": "200",
+  "base": "porcao",
+  "calories": 20,
+  "nutrients": {
+   "total_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "saturated_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 1.8,
+    "unit": "mg",
+    "daily_value": 0
+   },
+   "total_carbohydrate": {
+    "amount": 5,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": 5,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "protein": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182045.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "170 g (1 pouch)",
+  "servings_per_container": null,
+  "base": "porcao",
+  "calories": 191,
+  "nutrients": {
+   "total_fat": {
+    "amount": 1.2,
+    "unit": "g",
+    "daily_value": 16
+   },
+   "saturated_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 17,
+    "unit": "mg",
+    "daily_value": 1
+   },
+   "total_carbohydrate": {
+    "amount": 32,
+    "unit": "g",
+    "daily_value": 11
+   },
+   "dietary_fiber": {
+    "amount": 4.1,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "total_sugars": {
+    "amount": 0.7,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "protein": {
+    "amount": 13,
+    "unit": "g",
+    "daily_value": 26
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182100.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "60 g (3 colheres de sopa)",
+  "servings_per_container": "4",
+  "base": "porcao",
+  "calories": 15,
+  "nutrients": {
+   "total_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "saturated_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 216,
+    "unit": "mg",
+    "daily_value": 11
+   },
+   "total_carbohydrate": {
+    "amount": 3.7,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "dietary_fiber": {
+    "amount": 0.4,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "total_sugars": {
+    "amount": 1.9,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "protein": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182114.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "15 g (1 colher e 1/2 de sopa)",
+  "servings_per_container": "Cerca de 13",
+  "base": "porcao",
+  "calories": 24,
+  "nutrients": {
+   "total_fat": {
+    "amount": 0.2,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "saturated_fat": {
+    "amount": 1.5,
+    "unit": "g",
+    "daily_value": 7
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 7,
+    "unit": "mg",
+    "daily_value": 0
+   },
+   "total_carbohydrate": {
+    "amount": 0.8,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": {
+    "amount": 0.8,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "added_sugars": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "protein": {
+    "amount": 0.2,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182134.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "4,75 g (1/2 tablette)",
+  "servings_per_container": "24",
+  "base": "porcao",
+  "calories": 14,
+  "nutrients": {
+   "total_fat": {
+    "amount": 1.1,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "saturated_fat": {
+    "amount": 0.6,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 898,
+    "unit": "mg",
+    "daily_value": 45
+   },
+   "total_carbohydrate": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": {
+    "amount": 0.3,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "added_sugars": {
+    "amount": 0.3,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "protein": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182153.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "17 g (1 envelope)",
+  "servings_per_container": null,
+  "base": "porcao",
+  "calories": 17,
+  "nutrients": {
+   "total_fat": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "saturated_fat": {
+    "amount": 0.6,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 255,
+    "unit": "mg",
+    "daily_value": 26
+   },
+   "total_carbohydrate": {
+    "amount": 5.3,
+    "unit": "g",
+    "daily_value": 4
+   },
+   "dietary_fiber": {
+    "amount": 0.4,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "total_sugars": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 0.4,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "protein": {
+    "amount": 0.3,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182212.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "2,4 g (1/4 colher de sopa)",
+  "servings_per_container": "cerca de 4",
+  "base": "porcao",
+  "calories": 6,
+  "nutrients": {
+   "total_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "saturated_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 6.4,
+    "unit": "mg",
+    "daily_value": 0
+   },
+   "total_carbohydrate": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "protein": {
+    "amount": 1.4,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182224.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "69 g (1 copo)",
+  "servings_per_container": null,
+  "base": "porcao",
+  "calories": 305,
+  "nutrients": {
+   "total_fat": {
+    "amount": 8.1,
+    "unit": "g",
+    "daily_value": 18
+   },
+   "saturated_fat": {
+    "amount": 5.2,
+    "unit": "g",
+    "daily_value": 26
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 837,
+    "unit": "mg",
+    "daily_value": 42
+   },
+   "total_carbohydrate": {
+    "amount": 40,
+    "unit": "g",
+    "daily_value": 13
+   },
+   "dietary_fiber": {
+    "amount": 3.2,
+    "unit": "g",
+    "daily_value": 13
+   },
+   "total_sugars": {
+    "amount": 1.7,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "added_sugars": {
+    "amount": 1.2,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "protein": {
+    "amount": 12,
+    "unit": "g",
+    "daily_value": 18
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182234.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "20 g (2 colheres de sopa)",
+  "servings_per_container": "19",
+  "base": "porcao",
+  "calories": 73,
+  "nutrients": {
+   "total_fat": {
+    "amount": 0.5,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "saturated_fat": {
+    "amount": 0.2,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 44,
+    "unit": "mg",
+    "daily_value": 2
+   },
+   "total_carbohydrate": {
+    "amount": 16,
+    "unit": "g",
+    "daily_value": 5
+   },
+   "dietary_fiber": {
+    "amount": 1.8,
+    "unit": "g",
+    "daily_value": 7
+   },
+   "total_sugars": {
+    "amount": 15,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 15,
+    "unit": "g",
+    "daily_value": 30
+   },
+   "protein": {
+    "amount": 0.7,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182245.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "13 ml (1 colher de sopa)",
+  "servings_per_container": null,
+  "base": "porcao",
+  "calories": 108,
+  "nutrients": {
+   "total_fat": {
+    "amount": 12,
+    "unit": "g",
+    "daily_value": 22
+   },
+   "saturated_fat": {
+    "amount": 11,
+    "unit": "g",
+    "daily_value": 51
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 0,
+    "unit": "mg",
+    "daily_value": 0
+   },
+   "total_carbohydrate": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": null,
+   "added_sugars": null,
+   "protein": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182300.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "30 g (3 1/3 biscoitos)",
+  "servings_per_container": "9",
+  "base": "porcao",
+  "calories": 140,
+  "nutrients": {
+   "total_fat": {
+    "amount": 5.8,
+    "unit": "g",
+    "daily_value": 9
+   },
+   "saturated_fat": {
+    "amount": 1.6,
+    "unit": "g",
+    "daily_value": 8
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 74,
+    "unit": "mg",
+    "daily_value": 4
+   },
+   "total_carbohydrate": {
+    "amount": 21,
+    "unit": "g",
+    "daily_value": 7
+   },
+   "dietary_fiber": {
+    "amount": 0.7,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "total_sugars": {
+    "amount": 11,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 11,
+    "unit": "g",
+    "daily_value": 22
+   },
+   "protein": {
+    "amount": 1.5,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182311.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "30 g (3 a 1/2 de biscoitos)",
+  "servings_per_container": "4",
+  "base": "porcao",
+  "calories": 143,
+  "nutrients": {
+   "total_fat": {
+    "amount": 5.8,
+    "unit": "g",
+    "daily_value": 9
+   },
+   "saturated_fat": {
+    "amount": 2.7,
+    "unit": "g",
+    "daily_value": 14
+   },
+   "trans_fat": {
+    "amount": 0.1,
+    "unit": "g",
+    "daily_value": 5
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 79,
+    "unit": "mg",
+    "daily_value": 4
+   },
+   "total_carbohydrate": {
+    "amount": 21,
+    "unit": "g",
+    "daily_value": 7
+   },
+   "dietary_fiber": {
+    "amount": 0.9,
+    "unit": "g",
+    "daily_value": 4
+   },
+   "total_sugars": {
+    "amount": 9.4,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 9.1,
+    "unit": "g",
+    "daily_value": 18
+   },
+   "protein": {
+    "amount": 1.6,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182331.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "20 g (2 colheres de sopa)",
+  "servings_per_container": "15",
+  "base": "porcao",
+  "calories": 75,
+  "nutrients": {
+   "total_fat": {
+    "amount": 0.2,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "saturated_fat": {
+    "amount": 0.1,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 28,
+    "unit": "mg",
+    "daily_value": 1
+   },
+   "total_carbohydrate": {
+    "amount": 18,
+    "unit": "g",
+    "daily_value": 6
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": {
+    "amount": 17,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 17,
+    "unit": "g",
+    "daily_value": 34
+   },
+   "protein": {
+    "amount": 0.3,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182339.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "20 g (2 colheres de sopa)",
+  "servings_per_container": "Cerca de 38",
+  "base": "porcao",
+  "calories": 75,
+  "nutrients": {
+   "total_fat": {
+    "amount": 0.2,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "saturated_fat": {
+    "amount": 0.1,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 28,
+    "unit": "mg",
+    "daily_value": 1
+   },
+   "total_carbohydrate": {
+    "amount": 18,
+    "unit": "g",
+    "daily_value": 6
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": {
+    "amount": 17,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 17,
+    "unit": "g",
+    "daily_value": 34
+   },
+   "protein": {
+    "amount": 0.3,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182349.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "30 g (3 + 1/2 de torradas)",
+  "servings_per_container": "Cerca de 5",
+  "base": "porcao",
+  "calories": 111,
+  "nutrients": {
+   "total_fat": {
+    "amount": 1.8,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "saturated_fat": {
+    "amount": 0.7,
+    "unit": "g",
+    "daily_value": 4
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 156,
+    "unit": "mg",
+    "daily_value": 8
+   },
+   "total_carbohydrate": {
+    "amount": 20,
+    "unit": "g",
+    "daily_value": 7
+   },
+   "dietary_fiber": {
+    "amount": 1.3,
+    "unit": "g",
+    "daily_value": 5
+   },
+   "total_sugars": {
+    "amount": 1.9,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 3,
+    "unit": "g",
+    "daily_value": 7
+   },
+   "protein": {
+    "amount": 7,
+    "unit": "g",
+    "daily_value": null
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182404.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "3 g (1 dosador)",
+  "servings_per_container": "100",
+  "base": "porcao",
+  "calories": null,
+  "nutrients": {
+   "total_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "saturated_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "total_carbohydrate": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "protein": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182422.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "13 ml (1 colher de sopa)",
+  "servings_per_container": "cerca de 38",
+  "base": "porcao",
+  "calories": 107,
+  "nutrients": {
+   "total_fat": {
+    "amount": 12,
+    "unit": "g",
+    "daily_value": 19
+   },
+   "saturated_fat": {
+    "amount": 1.7,
+    "unit": "g",
+    "daily_value": 9
+   },
+   "trans_fat": null,
+   "cholesterol": null,
+   "sodium": null,
+   "total_carbohydrate": null,
+   "dietary_fiber": null,
+   "total_sugars": null,
+   "added_sugars": null,
+   "protein": null,
+   "salt": null
+  }
+ },
+ "IMG_20261129_182439.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "200 ml (1 copo)",
+  "servings_per_container": "10",
+  "base": "porcao",
+  "calories": 0,
+  "nutrients": {
+   "total_fat": null,
+   "saturated_fat": null,
+   "trans_fat": null,
+   "cholesterol": null,
+   "sodium": {
+    "amount": 25,
+    "unit": "mg",
+    "daily_value": 1
+   },
+   "total_carbohydrate": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "dietary_fiber": null,
+   "total_sugars": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "protein": null,
+   "salt": null
+  }
+ },
+ "IMG_20261129_182451.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "200 ml (1 copo)",
+  "servings_per_container": "5",
+  "base": "porcao",
+  "calories": 73,
+  "nutrients": {
+   "total_fat": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "saturated_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 130,
+    "unit": "mg",
+    "daily_value": 7
+   },
+   "total_carbohydrate": {
+    "amount": 10,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": {
+    "amount": 10,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "protein": {
+    "amount": 6,
+    "unit": "g",
+    "daily_value": 12
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182513.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "85 g",
+  "servings_per_container": null,
+  "base": "porcao",
+  "calories": 39,
+  "nutrients": {
+   "total_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "saturated_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 36,
+    "unit": "mg",
+    "daily_value": 2
+   },
+   "total_carbohydrate": {
+    "amount": 5.4,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": 4,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "protein": {
+    "amount": 4.3,
+    "unit": "g",
+    "daily_value": 9
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182532.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "50 g (2 fatias)",
+  "servings_per_container": "9",
+  "base": "porcao",
+  "calories": 128,
+  "nutrients": {
+   "total_fat": {
+    "amount": 1.5,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "saturated_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 275,
+    "unit": "mg",
+    "daily_value": 14
+   },
+   "total_carbohydrate": {
+    "amount": 25,
+    "unit": "g",
+    "daily_value": 8
+   },
+   "dietary_fiber": {
+    "amount": 1.1,
+    "unit": "g",
+    "daily_value": 5
+   },
+   "total_sugars": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "protein": {
+    "amount": 4.7,
+    "unit": "g",
+    "daily_value": 9
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182546.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "12 g (1 colher de sopa)",
+  "servings_per_container": "29",
+  "base": "porcao",
+  "calories": 4.0,
+  "nutrients": {
+   "total_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "saturated_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 131,
+    "unit": "mg",
+    "daily_value": 7
+   },
+   "total_carbohydrate": {
+    "amount": 1.0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": 0.5,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 0.5,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "protein": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182601.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "Porção de 20 g (2 colheres de sopa)",
+  "servings_per_container": null,
+  "base": "porcao",
+  "calories": 71,
+  "nutrients": {
+   "total_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "saturated_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 0,
+    "unit": "mg",
+    "daily_value": 0
+   },
+   "total_carbohydrate": {
+    "amount": 17,
+    "unit": "g",
+    "daily_value": 4
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": {
+    "amount": 5.7,
+    "unit": "g",
+    "daily_value": 6
+   },
+   "added_sugars": null,
+   "protein": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182613.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "12 g (1 colher de sopa)",
+  "servings_per_container": "cerca de 17",
+  "base": "porcao",
+  "calories": 21,
+  "nutrients": {
+   "total_fat": {
+    "amount": 1.8,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "saturated_fat": {
+    "amount": 0.3,
+    "unit": "g",
+    "daily_value": 2
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 126,
+    "unit": "mg",
+    "daily_value": 6
+   },
+   "total_carbohydrate": {
+    "amount": 1.2,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": {
+    "amount": 0.5,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "added_sugars": {
+    "amount": 0.5,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "protein": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "salt": null
+  }
+ },
+ "IMG_20261129_182624.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "12 g (1 colher de sopa)",
+  "servings_per_container": "67",
+  "base": "100g",
+  "calories": 77,
+  "nutrients": {
+   "total_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "saturated_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": {
+    "amount": 0,
+    "unit": "mg",
+    "daily_value": 0
+   },
+   "sodium": {
+    "amount": 435,
+    "unit": "mg",
+    "daily_value": 18
+   },
+   "total_carbohydrate": {
+    "amount": 18,
+    "unit": "g",
+    "daily_value": 6
+   },
+   "dietary_fiber": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "total_sugars": {
+    "amount": 12,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 1.5,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "protein": {
+    "amount": 0.5,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182648.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "30 g (1 e 1/2 fatia)",
+  "servings_per_container": "Cerca de 7",
+  "base": "porcao",
+  "calories": 29,
+  "nutrients": {
+   "total_fat": {
+    "amount": 0.9,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "saturated_fat": {
+    "amount": 0.3,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 274,
+    "unit": "mg",
+    "daily_value": 14
+   },
+   "total_carbohydrate": {
+    "amount": 3.6,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "added_sugars": {
+    "amount": 1,
+    "unit": "g",
+    "daily_value": 1
+   },
+   "protein": {
+    "amount": 0.7,
+    "unit": "g",
+    "daily_value": 9
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182654.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "30 g (1/2 fatia)",
+  "servings_per_container": "5",
+  "base": "porcao",
+  "calories": 96,
+  "nutrients": {
+   "total_fat": {
+    "amount": 2,
+    "unit": "g",
+    "daily_value": 5
+   },
+   "saturated_fat": {
+    "amount": 0.6,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "trans_fat": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "cholesterol": {
+    "amount": null,
+    "unit": "mg",
+    "daily_value": null
+   },
+   "sodium": {
+    "amount": 128,
+    "unit": "mg",
+    "daily_value": 6
+   },
+   "total_carbohydrate": {
+    "amount": 2,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "dietary_fiber": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "total_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   },
+   "protein": {
+    "amount": 7.2,
+    "unit": "g",
+    "daily_value": 14
+   },
+   "salt": {
+    "amount": null,
+    "unit": "g",
+    "daily_value": null
+   }
+  }
+ },
+ "IMG_20261129_182705.jpg": {
+  "eh_tabela_nutricional": true,
+  "serving_size": "100 g (1 prato raso)",
+  "servings_per_container": "4",
+  "base": "100g",
+  "calories": 268,
+  "nutrients": {
+   "total_fat": {
+    "amount": 3,
+    "unit": "g",
+    "daily_value": 5
+   },
+   "saturated_fat": {
+    "amount": 1.3,
+    "unit": "g",
+    "daily_value": 7
+   },
+   "trans_fat": {
+    "amount": 0,
+    "unit": "g",
+    "daily_value": 0
+   },
+   "cholesterol": null,
+   "sodium": {
+    "amount": 840,
+    "unit": "mg",
+    "daily_value": 42
+   },
+   "total_carbohydrate": {
+    "amount": 49,
+    "unit": "g",
+    "daily_value": 16
+   },
+   "dietary_fiber": {
+    "amount": 2.5,
+    "unit": "g",
+    "daily_value": 10
+   },
+   "total_sugars": {
+    "amount": 5.3,
+    "unit": "g",
+    "daily_value": null
+   },
+   "added_sugars": {
+    "amount": 1.5,
+    "unit": "g",
+    "daily_value": 3
+   },
+   "protein": {
+    "amount": 9.9,
+    "unit": "g",
+    "daily_value": 20
+   },
+   "salt": null
+  }
+ }
+}

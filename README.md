@@ -3,9 +3,6 @@
 Grupo: Angelita Dias, Carolline Mariz, Fernando Rangel, Guaraci Rios, Ivo Caetano, João Rietra,
 Mikael Mulatinho.
 
-> Os trechos marcados **[GRUPO]** são a proposta autoral: o enunciado exige que sejam escritos pelo
-> grupo. Apague este aviso e os marcadores ao preencher.
-
 ## Problema e usuário
 
 Para qualquer adulto, que precise verificar o teor de açúcar, o nosso app recebe fotos de rótulos de
@@ -83,21 +80,25 @@ IA a partir das imagens. Para as 32 fotos novas de produtos brasileiros, a plani
 
 ### Fotos novas (32, gabarito `gabarito_mikael.csv`)
 
-Comparação em seis campos por foto. Acerto: valor dentro de 0,5 (ou 5%). "Nulo x zero": o modelo
-deixou em branco um valor que o rótulo traz como zero; conta à parte, não como erro.
+Comparação em seis campos por foto (`python comparar.py`, sobre as leituras salvas em
+`resultados/fotos_novas/`). Acerto: valor dentro de 0,5 (ou 5%). "Nulo x zero": o modelo deixou em
+branco um valor que o rótulo traz como zero; conta à parte, não como acerto nem erro.
 
 | campo | qwen (app): acerto / erro / nulo x zero | Haiku (comparação): acerto / erro / nulo x zero |
 |---|---|---|
-| calorias | 26 / 4 / 2 | 25 / 5 / 2 |
-| açúcar total | 20 / 6 / 6 | 22 / 4 / 6 |
-| açúcar adicionado | 18 / 4 / 9 | 20 / 2 / 9 |
-| gordura total | 19 / 6 / 7 | 24 / 1 / 7 |
-| sódio | 26 / 3 / 3 | 26 / 4 / 2 |
-| proteína | 22 / 3 / 7 | 23 / 2 / 7 |
-| total | 131 / 26 / 34 | 140 / 18 / 33 |
+| Calorias | 27 / 3 / 2 | 28 / 2 / 2 |
+| Açúcar total | 22 / 4 / 6 | 24 / 2 / 6 |
+| Açúcar adicionado | 21 / 2 / 9 | 23 / 0 / 9 |
+| Gordura total | 19 / 6 / 7 | 24 / 1 / 7 |
+| Sódio | 26 / 3 / 3 | 28 / 2 / 2 |
+| Proteína | 22 / 3 / 7 | 23 / 2 / 7 |
+| total | 137 / 21 / 34 | 150 / 9 / 33 |
 
-Uma execução por modelo. O total tem 192 comparações: 191 campos com referência, mais uma linha
-sem valor de referência no gabarito.
+São 192 comparações (32 fotos x 6 campos), uma execução por modelo. As checagens do app dispararam
+em 6 das 9 fotos em que o qwen errou algum desses campos, e em 1 das 23 sem erro neles.
+
+Antes desta medição, 15 células da planilha foram ajustadas ao valor por porção (ou à digitação)
+depois de conferidas nas fotos. A conferência foi pontual, não da planilha inteira.
 
 ### Lote antigo (14 imagens, 29/11/2026)
 
@@ -123,8 +124,8 @@ Slides: [slides/rotulo_kids.pptx](slides/rotulo_kids.pptx), gerados por `slides/
 
 ## Limitações
 
-- Nenhum rótulo do conjunto de avaliação traz a linha de açúcar adicionado: essa regra não foi
-  medida.
+- Nenhum rótulo do conjunto de 14 imagens traz a linha de açúcar adicionado; ela só foi medida nas
+  fotos novas.
 - O conjunto de 14 imagens é pequeno. As 32 fotos novas são de produtos brasileiros, mas têm só uma
   rodada por modelo.
 - Não medido: YOLO e IoU sobre caixas (o app transcreve texto, não devolve caixas).
@@ -142,15 +143,6 @@ Limites: embalagem amassada, reflexo forte e foto cortada. Nesses casos o app de
 
 ## Declaração de uso de IA
 
-O código, os prompts (`prompts.py`), a validação do esquema e o gerador de slides foram desenvolvidos com o apoio do Claude Code (Anthropic). Modelos de linguagem também realizaram a leitura das tabelas: o Qwen, via Groq, atuou na aplicação e na avaliação, e o Claude Haiku foi empregado em uma comparação paralela. A pré-anotação do gabarito público foi gerada por IA a partir das imagens e conferida manualmente nas linhas e fotos correspondentes. A planilha com os novos rótulos foi elaborada por um integrante do grupo e passou por conferência manual.
+O código, os prompts (`prompts.py`), a validação do esquema e o gerador de slides foram desenvolvidos com o apoio do Claude Code (Anthropic). Modelos de linguagem também realizaram a leitura das tabelas: o Qwen, via Groq, atuou na aplicação e na avaliação, e o Claude Haiku foi empregado em uma comparação paralela. A pré-anotação do gabarito público foi gerada por IA a partir das imagens e conferida manualmente nas linhas e fotos correspondentes. A planilha com os novos rótulos foi elaborada por um integrante do grupo e passou por conferência manual; 15 células foram depois ajustadas com apoio do Claude Code, a partir das fotos.
 
 A proposta, a justificativa da escolha do Streamlit, a análise de erros e as conclusões foram redigidas e revisadas pelo grupo.
-
-## Pendências do grupo
-
-- [TODO] Escrever os blocos **[GRUPO]** acima (problema, VLM, Streamlit, erros, declaração de IA).
-- [TODO] Conferir à mão pelo menos 5 linhas de `exemplos/gabarito.csv` e registrar quais.
-- [TODO] Atualizar o slide 9 depois dessa conferência: hoje diz que o gabarito é pré-anotado.
-- [TODO] Reescrever os slides 2 e 3 com as palavras do grupo (estão marcados RASCUNHO).
-- [TODO] Definir quem apresenta cada parte (7 integrantes).
-- [TODO] Adicionar o link da entrega no Classroom.
