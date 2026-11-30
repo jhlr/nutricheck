@@ -7,6 +7,7 @@ Uso: python avaliar.py
 import csv
 import hashlib
 import json
+from collections import Counter
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
@@ -264,6 +265,7 @@ def comparar_com_dataset(gabarito: list[dict[str, str]], resumo: list[str]) -> N
     # o dataset não tem a linha de sal
     campos = ["calories", *(n for n in NUTRIENTES_AVALIADOS if n != "salt")]
     diferencas: list[str] = []
+    categorias: Counter[str] = Counter()
     total = 0
     for linha in gabarito:
         if linha["imagem"] not in publico:
@@ -272,11 +274,21 @@ def comparar_com_dataset(gabarito: list[dict[str, str]], resumo: list[str]) -> N
         for campo in campos:
             total += 1
             deles, nosso = CAMPOS[campo](dados), esperado(linha, campo)
-            if deles != nosso:
-                diferencas.append(f"| {linha['imagem']} | {campo} | {nosso} | {deles} |")
+            if deles == nosso:
+                continue
+            if deles is None:
+                categorias["dataset sem valor"] += 1
+            elif nosso is None and deles == 0:
+                # o rótulo não traz a linha; o dataset preencheu com zero
+                categorias["nulo x zero (convenção)"] += 1
+            else:
+                categorias["valor diferente"] += 1
+            diferencas.append(f"| {linha['imagem']} | {campo} | {nosso} | {deles} |")
     resumo.append("\n## Anotação do dataset público x gabarito conferido\n")
     resumo.append(f"Divergem {percentual(len(diferencas), total)} dos campos.\n")
-    resumo.append("| imagem | campo | gabarito | dataset |\n|---|---|---|---|")
+    for nome, quantos in categorias.most_common():
+        resumo.append(f"- {nome}: {quantos}")
+    resumo.append("\n| imagem | campo | gabarito | dataset |\n|---|---|---|---|")
     resumo.extend(diferencas)
 
 

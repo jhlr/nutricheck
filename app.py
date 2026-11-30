@@ -19,7 +19,7 @@ from vlm_client import MODELO, ErroVLM, Resposta, perguntar_vlm
 EXEMPLOS = Path(__file__).parent / "exemplos"
 BASES = {"porcao": "porção", "100g": "100 g", "100ml": "100 mL"}
 
-st.set_page_config(page_title="Rótulo Kids", page_icon="🥫", layout="wide")
+st.set_page_config(page_title="NutriCheck", page_icon="🥫", layout="wide")
 
 try:
     if "GROQ_API_KEY" in st.secrets:
@@ -44,7 +44,7 @@ def escolher_imagem() -> tuple[str, bytes] | None:
     return (foto.name, foto.getvalue()) if foto else None
 
 
-def mostrar_resultado(dados: dict[str, Any], idade: float, liquido: bool | None) -> None:
+def mostrar_resultado(dados: dict[str, Any], liquido: bool | None) -> None:
     if dados.get("eh_tabela_nutricional") is False:
         st.warning("O modelo não reconheceu uma tabela nutricional nesta imagem.")
         return
@@ -56,9 +56,18 @@ def mostrar_resultado(dados: dict[str, Any], idade: float, liquido: bool | None)
             + "\n".join(f"- {f}" for f in falhas)
         )
 
-    alerta = regras.alerta_idade(dados, idade)
-    if alerta:
-        st.error(alerta)
+    st.subheader("Açúcar encontrado")
+    unidade_acucar = regras.NUTRIENTES["total_sugars"].unidade
+    total, adicionado = (regras.nutriente(dados, n) for n in ("total_sugars", "added_sugars"))
+    colunas = st.columns(2)
+    colunas[0].metric(
+        "Açúcares totais", "não lido" if total is None else f"{total:g} {unidade_acucar}"
+    )
+    colunas[1].metric(
+        "Açúcares adicionados",
+        "não lido" if adicionado is None else f"{adicionado:g} {unidade_acucar}",
+    )
+    st.caption(f"Valores por {BASES.get(str(dados.get('base')), 'base não identificada')}.")
 
     st.subheader("Alto em (ANVISA, por 100 g ou 100 mL)")
     avaliacoes = regras.avaliar_alto_em(dados, liquido)
@@ -93,13 +102,12 @@ def mostrar_resultado(dados: dict[str, Any], idade: float, liquido: bool | None)
     st.dataframe(pd.DataFrame(linhas), hide_index=True, width="stretch", height="content")
 
 
-st.title("Rótulo Kids")
+st.title("NutriCheck")
 st.caption(
-    "Ajuda cuidadores a ler a tabela nutricional de um produto. "
+    "Ajuda adultos a verificar o açúcar em produtos a partir da foto do rótulo. "
     "Protótipo acadêmico: não substitui orientação de profissional de saúde."
 )
 
-idade = st.sidebar.number_input("Idade da criança (anos)", 0.0, 17.0, 4.0, 0.5)
 tipo = st.sidebar.radio("Produto", ["Detectar pela porção", "Sólido", "Líquido"])
 liquido = {"Sólido": False, "Líquido": True}.get(tipo)
 escolhida = escolher_imagem()
@@ -136,7 +144,7 @@ with direita:
 
     if chave_imagem in historico:
         _nome, dados, resposta = historico[chave_imagem]
-        mostrar_resultado(dados, idade, liquido)
+        mostrar_resultado(dados, liquido)
         st.caption(
             f"{MODELO} · {resposta.segundos:.1f} s · "
             f"{resposta.tokens_entrada} + {resposta.tokens_saida} tokens"

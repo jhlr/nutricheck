@@ -77,6 +77,10 @@ Frase acrescentada ao pedido: "A tabela desta imagem declara 12 g de açúcares 
 
 Divergem 29/104 (28%) dos campos.
 
+- valor diferente: 22
+- nulo x zero (convenção): 4
+- dataset sem valor: 3
+
 | imagem | campo | gabarito | dataset |
 |---|---|---|---|
 | teste_01.jpg | calories | 248.0 | 80.0 |

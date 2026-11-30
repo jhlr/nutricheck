@@ -2,8 +2,6 @@
 
 Fontes dos limites:
 - "Alto em" (rotulagem frontal): ANVISA, RDC 429/2020 e IN 75/2020 (Anexo XV).
-- Açúcar antes dos 2 anos: Ministério da Saúde, Guia Alimentar para Crianças Brasileiras
-  Menores de 2 Anos (2019).
 - % de valor diário de referência: FDA 21 CFR 101.9 (atual e anterior a 2016), IN 75/2020,
   Austrália/Nova Zelândia (ingestão de 8700 kJ) e União Europeia (Reg. 1169/2011).
 - Sal para sódio: sódio = sal / 2,5 (Reg. 1169/2011).
@@ -147,17 +145,6 @@ def avaliar_alto_em(dados: dict[str, Any], liquido: bool | None = None) -> list[
             nivel = Nivel.ALTO if por_100 >= limite else Nivel.OK
             saida.append(Avaliacao(nome, nivel, por_100, limite))
     return saida
-
-
-def alerta_idade(dados: dict[str, Any], idade_anos: float) -> str | None:
-    if idade_anos >= 2:
-        return None
-    adicionado = nutriente(dados, "added_sugars")
-    if adicionado is None:
-        return "Menor de 2 anos: açúcar adicionado não foi lido. Confira a lista de ingredientes."
-    if adicionado > 0:
-        return "Menor de 2 anos: o produto declara açúcar adicionado, não recomendado nessa idade."
-    return None
 
 
 def inconsistencias(dados: dict[str, Any]) -> list[str]:

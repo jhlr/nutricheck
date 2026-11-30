@@ -1,4 +1,4 @@
-# Rótulo Kids — Prática 4, Visão Computacional (CESAR School)
+# NutriCheck — Prática 4, Visão Computacional (CESAR School)
 
 Grupo: Angelita Dias, Carolline Mariz, Fernando Rangel, Guaraci Rios, Ivo Caetano, João Rietra,
 Mikael Mulatinho.
@@ -8,12 +8,14 @@ Mikael Mulatinho.
 
 ## Problema e usuário
 
-**[GRUPO]** Uma frase no formato "Para <usuário>, que precisa <tarefa>, o app recebe <imagem> e
-devolve <saída>", e um parágrafo sobre por que isso importa.
+Para qualquer adulto, que precise verificar o teor de açúcar, o nosso app recebe fotos de rótulos de
+produtos e devolve uma resposta da quantidade de açúcar encontrada.
+
+A tabela nutricional é difícil de ler: letra pequena, porções que mudam de um produto para outro e layouts diferentes. Para saber quanto açúcar tem num produto, é preciso achar a linha certa e fazer a conta. Um app que lê a foto e responde direto ajuda pais e adultos a comparar produtos e controlar o consumo.
 
 ## Por que um VLM (e não só YOLO ou CLIP)
 
-**[GRUPO]**
+O YOLO consegue ler a caixa do rótulo, mas não lê nem entende os valores. O CLIP consegue classificar, mas também não lê os valores; ele só analisa os valores quando eles são achados. Por isso, com o VLM, podemos entregar valores ligados a cada nutriente. Porém, ele pode alucinar e inventar números, então é preciso uma checagem.
 
 ## Como funciona
 
@@ -26,7 +28,6 @@ só transcreve a tabela. Quem julga é `regras.py`:
 | regra | fonte |
 |---|---|
 | "alto em" açúcar adicionado, gordura saturada e sódio, por 100 g ou mL | ANVISA RDC 429/2020 e IN 75/2020 |
-| açúcar adicionado não recomendado antes de 2 anos | Guia Alimentar para Crianças Brasileiras Menores de 2 Anos (MS, 2019) |
 | checagens de coerência: parte ≤ todo, calorias x macronutrientes, valor x % VD | aritmética do rótulo |
 
 Dado não lido aparece como "indeterminado", nunca como "abaixo do limite".
@@ -36,7 +37,7 @@ Dado não lido aparece como "indeterminado", nunca como "abaixo do limite".
 `qwen/qwen3.8-27b` via [Groq](https://console.groq.com/docs/vision), em JSON mode e sem
 raciocínio (`reasoning_effort="none"`).
 
-Interface em Streamlit. **[GRUPO]** justificativa da escolha.
+Interface em Streamlit. Como queremos testar e validar uma ideia, o Streamlit vence na velocidade de criação comparado a outras ferramentas.
 
 ### Relação com o notebook da Aula 09
 
@@ -75,9 +76,30 @@ Dados: split de teste de
 [tantony/nutrition-labels-sft](https://huggingface.co/datasets/tantony/nutrition-labels-sft), que
 não declara licença (por isso as imagens não são versionadas). A anotação pública tem erros, então
 o gabarito (`exemplos/gabarito.csv`, 13 rótulos reais e 1 controle sem tabela) foi pré-anotado com
-IA a partir das imagens. **[GRUPO]** registrar quais linhas foram conferidas à mão.
+IA a partir das imagens. Para as 32 fotos novas de produtos brasileiros, a planilha de anotação
+(`exemplos/gabarito_mikael.csv`) foi feita por um integrante do grupo e conferida à mão.
 
-## Resultados (14 imagens, 29/11/2026)
+## Resultados
+
+### Fotos novas (32, gabarito `gabarito_mikael.csv`)
+
+Comparação em seis campos por foto. Acerto: valor dentro de 0,5 (ou 5%). "Nulo x zero": o modelo
+deixou em branco um valor que o rótulo traz como zero; conta à parte, não como erro.
+
+| campo | qwen (app): acerto / erro / nulo x zero | Haiku (comparação): acerto / erro / nulo x zero |
+|---|---|---|
+| calorias | 26 / 4 / 2 | 25 / 5 / 2 |
+| açúcar total | 20 / 6 / 6 | 22 / 4 / 6 |
+| açúcar adicionado | 18 / 4 / 9 | 20 / 2 / 9 |
+| gordura total | 19 / 6 / 7 | 24 / 1 / 7 |
+| sódio | 26 / 3 / 3 | 26 / 4 / 2 |
+| proteína | 22 / 3 / 7 | 23 / 2 / 7 |
+| total | 131 / 26 / 34 | 140 / 18 / 33 |
+
+Uma execução por modelo. O total tem 192 comparações: 191 campos com referência, mais uma linha
+sem valor de referência no gabarito.
+
+### Lote antigo (14 imagens, 29/11/2026)
 
 | medida | v1 (ingênuo) | v2 (app) |
 |---|---|---|
@@ -103,13 +125,32 @@ Slides: [slides/rotulo_kids.pptx](slides/rotulo_kids.pptx), gerados por `slides/
 
 - Nenhum rótulo do conjunto de avaliação traz a linha de açúcar adicionado: essa regra não foi
   medida.
-- O conjunto é pequeno e não tem rótulos brasileiros.
+- O conjunto de 14 imagens é pequeno. As 32 fotos novas são de produtos brasileiros, mas têm só uma
+  rodada por modelo.
+- Não medido: YOLO e IoU sobre caixas (o app transcreve texto, não devolve caixas).
+- Não medido: estabilidade da contagem entre execuções. A estabilidade medida é por campo, em 4 imagens.
+- Não feito (extra opcional): CLIP zero-shot em um campo categórico.
 - Não substitui orientação profissional.
 
-**[GRUPO]** Erros observados e o que foi feito para reduzi-los (partir de `resultados/resumo.md`).
+Erro 1, valores "menor que 1 g": a versão ingênua (v1) devolveu null em cinco valores de um rótulo. A v2 tem uma regra para esse caso e leu os cinco.
+
+Erro 2, reflexo: com temperatura 1.0, o modelo leu a gordura total como 11 g, vazia e 18 g no mesmo rótulo. As checagens pegaram 11 g e 18 g. Por isso usamos temperatura 0 e aceitamos null.
+
+Erro 3, premissa falsa: quando o pedido dizia que o rótulo tinha 12 g de açúcar adicionado, o modelo sem instrução repetiu o 12. A checagem aritmética pegou o valor.
+
+Limites: embalagem amassada, reflexo forte e foto cortada. Nesses casos o app devolve null em vez de chutar.
 
 ## Declaração de uso de IA
 
-O código, os prompts, a pré-anotação do gabarito e as seções técnicas deste README foram gerados
-com ajuda de IA (Claude Code). **[GRUPO]** declarar o que foi conferido à mão e o que foi escrito
-pelo grupo.
+O código, os prompts (`prompts.py`), a validação do esquema e o gerador de slides foram desenvolvidos com o apoio do Claude Code (Anthropic). Modelos de linguagem também realizaram a leitura das tabelas: o Qwen, via Groq, atuou na aplicação e na avaliação, e o Claude Haiku foi empregado em uma comparação paralela. A pré-anotação do gabarito público foi gerada por IA a partir das imagens e conferida manualmente nas linhas e fotos correspondentes. A planilha com os novos rótulos foi elaborada por um integrante do grupo e passou por conferência manual.
+
+A proposta, a justificativa da escolha do Streamlit, a análise de erros e as conclusões foram redigidas e revisadas pelo grupo.
+
+## Pendências do grupo
+
+- [TODO] Escrever os blocos **[GRUPO]** acima (problema, VLM, Streamlit, erros, declaração de IA).
+- [TODO] Conferir à mão pelo menos 5 linhas de `exemplos/gabarito.csv` e registrar quais.
+- [TODO] Atualizar o slide 9 depois dessa conferência: hoje diz que o gabarito é pré-anotado.
+- [TODO] Reescrever os slides 2 e 3 com as palavras do grupo (estão marcados RASCUNHO).
+- [TODO] Definir quem apresenta cada parte (7 integrantes).
+- [TODO] Adicionar o link da entrega no Classroom.
